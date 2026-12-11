@@ -1,0 +1,5 @@
+fichero.internas=transferencias_internas.txt
+fichero.externas=transferencias_externas.txt
+fichero.sin_saldo=transferencias_sin_saldo.txt
+fichero.bloqueo=transferencias.bloqueo
+delimitador=;
